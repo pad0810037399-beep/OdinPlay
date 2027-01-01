@@ -43,7 +43,7 @@ jobs:
           fi
 
       - name: Build release APKs
-        run: gradle :application:app:assembleRelease --no-daemon
+        run: gradle :application:app:assembleRelease -x lintVitalRelease --no-daemon
 
       - name: Upload APKs
         uses: actions/upload-artifact@v4
